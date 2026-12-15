@@ -1,0 +1,6 @@
+{
+  "name": "RE4 Archive Studio",
+  "description": "Professional unpacker, hex inspector, and packer for Resident Evil 4 (2005/2007) DAT and GCA archives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
